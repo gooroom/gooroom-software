@@ -9,8 +9,8 @@ conf = configuration_data()
 conf.set_quoted('VERSION', meson.project_version())
 conf.set_quoted('PACKAGE_NAME', meson.project_name())
 conf.set_quoted('PACKAGE_VERSION', meson.project_version())
-conf.set_quoted('GOOROOM_VERSION', 'gooroom-3.0')
-conf.set_quoted('HGOOROOM_VERSION', 'hancom-3.0')
+conf.set_quoted('GOOROOM_VERSION', 'gooroom-4.0')
+conf.set_quoted('HGOOROOM_VERSION', 'hancom-4.0')
 
 # this refers to the gnome-software plugin API version
 # this is not in any way related to a package or soname version
@@ -173,7 +173,7 @@ if get_option('gudev')
 endif
 
 if get_option('snap')
-  snap = dependency('snapd-glib', version : '>= 1.45')
+  snap = dependency('snapd-glib-2', version : '>= 1.45')
 endif
 
 gnome = import('gnome')

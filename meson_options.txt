@@ -7,6 +7,7 @@ option('packagekit_autoremove', type : 'boolean', value : true, description : 'a
 option('polkit', type : 'boolean', value : true, description : 'enable PolKit support')
 option('fwupd', type : 'boolean', value : false, description : 'enable fwupd support')
 option('flatpak', type : 'boolean', value : true, description : 'enable Flatpak support')
+option('ostree', type : 'boolean', value : false, description : 'enable ostree support')
 option('rpm_ostree', type : 'boolean', value : false, description : 'enable rpm-ostree support')
 option('steam', type : 'boolean', value : false, description : 'enable Steam support')
 option('shell_extensions', type : 'boolean', value : false, description : 'enable shell extensions support')
