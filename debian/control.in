@@ -5,7 +5,7 @@ Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.
 Uploaders: @GNOME_TEAM@
 Build-Depends: appstream,
                appstream-util,
-               debhelper-compat (= 12),
+               debhelper-compat (= 13),
                docbook-xsl,
                gnome-pkg-tools (>= 0.10),
                gsettings-desktop-schemas-dev (>= 3.18),
@@ -30,7 +30,7 @@ Build-Depends: appstream,
                valgrind [amd64 arm64 armhf i386 mips mips64 mips64el mipsel powerpc ppc64 ppc64el s390x],
                xsltproc
 Rules-Requires-Root: no
-Standards-Version: 4.3.0
+Standards-Version: 4.6.2
 Vcs-Browser: https://salsa.debian.org/gnome-team/gnome-software
 Vcs-Git: https://salsa.debian.org/gnome-team/gnome-software.git
 Homepage: https://wiki.gnome.org/Apps/Software
@@ -40,7 +40,7 @@ Architecture: any
 Depends: appstream,
          apt-config-icons,
          gooroom-software-common (= ${source:Version}),
-         gooroom-software-plugin-flatpak (= ${source:Version}),
+         gooroom-software-plugin-flatpak (= ${binary:Version}),
          gsettings-desktop-schemas (>= 3.18),
          libgtk3-perl,
          packagekit (>= 1.1.11),
@@ -65,7 +65,8 @@ Description: Software Center for Gooroom
 Package: gooroom-software-common
 Architecture: all
 Multi-Arch: foreign
-Depends: gooroom-software (= ${binary:Version}),
+Depends: gooroom-software (>= ${source:Version}),
+         gooroom-software (<< ${source:Version}.1~),
          ${misc:Depends}
 Description: Software Center for Gooroom (common files)
  Software lets you install and update applications and system extensions.
