@@ -1,3 +1,9 @@
+gooroom-software (3.30.6+5+grm5u1) gooroom-5.0; urgency=medium
+
+  * local package: Release for gooroom-5.0
+
+ -- jongkyung.woo <jkwoo@gooroom.kr>  Thu, 07 May 2026 15:59:09 +0900
+
 gooroom-software (3.30.6+5+grm5~alpha1) unstable; urgency=medium
 
   [ jongkyung.woo ]

@@ -1,0 +1,4 @@
+gooroom-software source: no-nmu-in-changelog
+gooroom-software source: source-nmu-has-incorrect-version-number
+gooroom-software source: latest-debian-changelog-entry-without-new-date
+gooroom-software source: unknown-field Original-Maintainer
